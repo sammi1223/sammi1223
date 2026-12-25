@@ -1,20 +1,26 @@
 # Sammy Kang
 
-I’m a senior software engineer working on **full-stack web applications** and **applied AI**. I like problems where a model can make a useful suggestion, but the person using the software still needs to understand and correct it.
+I’m a senior software engineer working on **full-stack web applications** and **applied AI**. I’m interested in what happens when a model makes a mistake, two users edit the same record or a system runs out of resources.
 
-## Featured project · [Triage Lab](https://github.com/sammi1223/triage-lab)
+## Selected projects
 
-A support ticket says *“Can I get a PDF for last month?”* A person might recognize a billing question. A simple text classifier can miss it entirely.
+### [Triage Lab](https://github.com/sammi1223/triage-lab) · [Try the live demo ↗](https://sammi1223.github.io/triage-lab/)
 
-Triage Lab shows when that happens. You can inspect the closest training example, adjust the cutoff for automatic routing and save a correction. Try saving competing decisions in two tabs to see how the API protects the first edit.
+A customer asks for “a PDF for last month.” The classifier misses the billing intent. Change “PDF” to “invoice” and inspect how the prediction changes. The browser demo runs locally on your device. The Python version adds an HTTP API and versioned SQLite writes.
 
-| Area | What to look for |
-| --- | --- |
-| Applied AI | [Text classification](https://github.com/sammi1223/triage-lab/blob/main/model.py) and [evaluation cases](https://github.com/sammi1223/triage-lab/blob/main/examples.json) that expose ambiguous requests and unknown words |
-| Software engineering | [Concurrent writes and regression tests](https://github.com/sammi1223/triage-lab/blob/main/test_triage.py) for duplicate submissions and stale edits |
-| Full-stack development | [Browser interactions](https://github.com/sammi1223/triage-lab/blob/main/app.js) connected to a [Python API and SQLite](https://github.com/sammi1223/triage-lab/blob/main/server.py) |
+[Routing model](https://github.com/sammi1223/triage-lab/blob/main/model.py) · [Concurrent review tests](https://github.com/sammi1223/triage-lab/blob/main/test_triage.py)
 
-[Run the sample locally](https://github.com/sammi1223/triage-lab#run-locally) · [Read the design decisions](https://github.com/sammi1223/triage-lab#design-decisions)
+### [Model Fit](https://github.com/sammi1223/model-fit)
+
+Which language models fit in 12 GiB of GPU memory? A React dashboard and a Next.js API compare four synthetic profiles. Adjust context length and concurrent sessions to see why changing weight precision only solves part of the problem.
+
+[React UI](https://github.com/sammi1223/model-fit/blob/main/pages/index.js) · [Estimator](https://github.com/sammi1223/model-fit/blob/main/fit.mjs) · [Browser tests](https://github.com/sammi1223/model-fit/blob/main/smoke.mjs)
+
+### [Agent Eval Kit](https://github.com/sammi1223/agent-eval-kit)
+
+A support agent gets all eight answers right, yet one answer has no supporting lookup. This Python harness replays synthetic traces to check evidence, tool budgets and retry behavior. It reports which cases improved or regressed between two policies.
+
+[Scoring rules](https://github.com/sammi1223/agent-eval-kit/blob/main/evaluate.py) · [Example trace](https://github.com/sammi1223/agent-eval-kit/blob/main/example.jsonl)
 
 ## Other work
 
