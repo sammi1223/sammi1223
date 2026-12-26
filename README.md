@@ -22,6 +22,12 @@ A support agent gets all eight answers right, yet one answer has no supporting l
 
 [Scoring rules](https://github.com/sammi1223/agent-eval-kit/blob/main/evaluate.py) · [Example trace](https://github.com/sammi1223/agent-eval-kit/blob/main/example.jsonl)
 
+### [Offline Report Kit](https://github.com/sammi1223/offline-report-kit)
+
+Four dashboards work offline with saved JSON exports from Plane, Langfuse, Zulip and Formbricks. Open a sample, compare two releases or filter unfinished survey responses. The files stay on your device.
+
+[Download the kit](https://github.com/sammi1223/offline-report-kit/archive/refs/heads/main.zip) · [Browser tests](https://github.com/sammi1223/offline-report-kit/blob/main/browser.mjs) · [Test results](https://github.com/sammi1223/offline-report-kit/actions/workflows/checks.yml)
+
 ## Other work
 
 - **AI agents** — I’ve worked on dashboards that show why a task paused, what input it needs and when it can resume.
