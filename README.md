@@ -2,9 +2,9 @@
 
 I’m a senior software engineer working across **embedded systems, IoT, full-stack web applications and applied AI**. I build tools that help engineers trace failures from the first sensor reading to the decision an AI agent makes.
 
-## Flagship project · Sensor Triage Lab
+## Flagship project · [Sensor Triage Lab](https://github.com/sammi1223/sensor-triage-lab)
 
-[**Try the live demo ↗**](https://sammi1223.github.io/sensor-triage-demo/) · [Explore the demo source](https://github.com/sammi1223/sensor-triage-demo)
+[**Try the live demo ↗**](https://sammi1223.github.io/sensor-triage-demo/) · [**Full repository**](https://github.com/sammi1223/sensor-triage-lab) · [Browser demo source](https://github.com/sammi1223/sensor-triage-demo)
 
 An I²C sensor stops responding. Where would you put the first two probes?
 
@@ -14,10 +14,10 @@ In this simulated burst, the sensor supply falls to **2.73 V** while the regulat
 
 Switch from **Sensor rail dip** to **Supply sag** to see how the diagnosis changes when both voltages fall together. Then open **Explore AI review** to compare the agents’ recommendations. The demo runs in your browser with simulated readings and recorded model responses.
 
-- **IoT** — I built a Python gateway that validates telemetry, rejects incomplete captures and streams readings to a dashboard with an event log and CSV export.
-- **Embedded systems** — I wrote ESP32 firmware in C++ to sample two voltage channels, check I²C acknowledgements and trigger a controlled load pulse. A shared C monitor uses separate alarm and recovery thresholds.
-- **PCB troubleshooting** — I designed and routed a two-layer KiCad fixture with five test points to isolate supply and bus faults. The layout passed design-rule checks. Physical validation is pending.
-- **Multi-agent AI** — I gave one local model two roles, power engineer and protocol engineer. The coordinator checks their votes against the measurements and flags disagreements or missing evidence for human review.
+- [**IoT**](https://github.com/sammi1223/sensor-triage-lab/blob/main/gateway/dashboard.py) — I built a Python gateway that validates telemetry, rejects incomplete captures and streams readings to a dashboard with an event log and CSV export.
+- [**Embedded systems**](https://github.com/sammi1223/sensor-triage-lab/blob/main/firmware/esp32/main.cpp) — I wrote ESP32 firmware in C++ to sample two voltage channels, check I²C acknowledgements and trigger a controlled load pulse. A shared C monitor uses separate alarm and recovery thresholds.
+- [**PCB troubleshooting**](https://github.com/sammi1223/sensor-triage-lab/blob/main/hardware/fabrication/README.md) — I designed and routed a two-layer KiCad fixture with five test points to isolate supply and bus faults. The layout passed design-rule checks. Physical validation is pending.
+- [**Multi-agent AI**](https://github.com/sammi1223/sensor-triage-lab/blob/main/gateway/agents.py) — I gave one local model two roles, power engineer and protocol engineer. The coordinator checks their votes against the measurements and flags disagreements or missing evidence for human review.
 
 ## More projects
 
