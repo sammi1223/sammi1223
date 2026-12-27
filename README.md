@@ -1,8 +1,25 @@
 # Sammy Kang
 
-I’m a senior software engineer working on **full-stack web applications** and **applied AI**. I’m interested in what happens when a model makes a mistake, two users edit the same record or a system runs out of resources.
+I’m a senior software engineer working across **embedded systems, IoT, full-stack web applications and applied AI**. I build tools that help engineers trace failures from the first sensor reading to the decision an AI agent makes.
 
-## Selected projects
+## Flagship project · Sensor Triage Lab
+
+[**Try the live demo ↗**](https://sammi1223.github.io/sensor-triage-demo/) · [Explore the demo source](https://github.com/sammi1223/sensor-triage-demo)
+
+An I²C sensor stops responding. Where would you put the first two probes?
+
+In this simulated burst, the sensor supply falls to **2.73 V** while the regulator output holds at **3.29 V**. Three probes go unanswered. I’d check the voltage drop along the sensor feed and ground return first.
+
+[![Sensor Triage Lab dashboard showing a steady source voltage, repeated sensor voltage dips and missed I²C acknowledgements](assets/sensor-triage-lab.png)](https://sammi1223.github.io/sensor-triage-demo/)
+
+Switch from **Sensor rail dip** to **Supply sag** to see how the diagnosis changes when both voltages fall together. Then open **Explore AI review** to compare the agents’ recommendations. The demo runs in your browser with simulated readings and recorded model responses.
+
+- **IoT** — I built a Python gateway that validates telemetry, rejects incomplete captures and streams readings to a dashboard with an event log and CSV export.
+- **Embedded systems** — I wrote ESP32 firmware in C++ to sample two voltage channels, check I²C acknowledgements and trigger a controlled load pulse. A shared C monitor uses separate alarm and recovery thresholds.
+- **PCB troubleshooting** — I designed and routed a two-layer KiCad fixture with five test points to isolate supply and bus faults. The layout passed design-rule checks. Physical validation is pending.
+- **Multi-agent AI** — I gave one local model two roles, power engineer and protocol engineer. The coordinator checks their votes against the measurements and flags disagreements or missing evidence for human review.
+
+## More projects
 
 ### [Triage Lab](https://github.com/sammi1223/triage-lab) · [Try the live demo ↗](https://sammi1223.github.io/triage-lab/)
 
